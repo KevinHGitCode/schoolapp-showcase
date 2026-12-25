@@ -33,11 +33,17 @@ Una plataforma donde cada rol ve solo lo que le corresponde:
 - **🎓 Ficha histórica del estudiante** por año escolar, con evolución por período y radar por materia.
 - **👪 Portal del acudiente:** automatrícula pública, varios estudiantes por familia, pago de matrícula
   en línea y notificaciones.
-- **🧑‍🏫 Vista del docente** con su día y sus asignaciones.
+- **🧑‍🏫 Mi día del docente:** agenda, llamado de lista y tema de la clase en una pantalla.
+- **🗺️ Mapa de cursos:** cuántos estudiantes van perdiendo cada asignatura.
+- **🎨 8 colores por colegio** y temas claro, oscuro suave y oscuro.
 - **📥 Carga masiva** de estudiantes por CSV con revisión antes de confirmar; exportación a Excel.
 - **🏢 Multi-sede** y toggle **público/privado** que oculta lo financiero en colegios públicos.
 
 ## Capturas
+
+![Mi día del docente](screenshots/mi-dia.png)
+
+![Mapa de cursos con los estudiantes en riesgo](screenshots/cursos.png)
 
 | | |
 |---|---|
@@ -64,12 +70,13 @@ Una plataforma donde cada rol ve solo lo que le corresponde:
   quality gate (`lint + format + types + test`) antes de entregar.
 
 ## Números del repositorio
-48 modelos · 40 migraciones · 61 clases de prueba · 43 decisiones de arquitectura documentadas (ADR). Desarrollado de marzo a agosto de 2026.
+50 modelos · 42 migraciones · 64 clases de prueba · 43 decisiones de arquitectura documentadas (ADR).
+Desarrollado desde marzo de 2026.
 
 ## Resultado
 Producto funcional de punta a punta en un colegio de demostración: flujo académico, portal del
-acudiente, cobro de matrícula (driver simulado y Wompi en sandbox) y administración de roles. **No llegó a
-producción**: el proyecto está en pausa desde agosto de 2026. Quedaron pendientes la paginación y los
+acudiente, cobro de matrícula (driver simulado y Wompi en sandbox) y administración de roles. **Todavía no está en
+producción**: sigue en desarrollo. Quedaron pendientes la paginación y los
 filtros de los listados grandes, la nómina y el buscador global.
 
 ## Mi rol
